@@ -1,0 +1,29 @@
+.TitleContainer {
+  text-align: center;
+  padding: 0px 12px 60px;
+}
+
+.TitleContainer button {
+  font-size: 13px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  padding: 8px 20px;
+  margin: 0;
+  text-transform: uppercase;
+  border-radius: 50px;
+  color: #e43c5c;
+  border: none;
+  background: color-mix(in srgb, #e43c5c, transparent 90%);
+}
+
+.TitleContainer p {
+  margin: 10px 0 0;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.TitleContainer p span {
+  color: #e43c5c;
+  text-transform: capitalize;
+}
+

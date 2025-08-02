@@ -1,0 +1,166 @@
+.TitleContainer {
+  text-align: center;
+  padding: 0px 12px 60px;
+}
+
+.MainContainer {
+  padding-top: 20px;
+  padding-bottom: 60px;
+}
+
+.TitleContainer button {
+  font-size: 13px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  padding: 8px 20px;
+  margin: 0;
+  text-transform: uppercase;
+  border-radius: 50px;
+  color: #e43c5c;
+  border: none;
+  background: color-mix(in srgb, #e43c5c, transparent 90%);
+}
+
+.TitleContainer p {
+  margin: 10px 0 0;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.TitleContainer p span {
+  color: #e43c5c;
+  text-transform: capitalize;
+}
+
+.map {
+  width: 100%;
+}
+
+.formContainer {
+  display: flex;
+}
+
+.formContainer .formLeft {
+  width: 33.33%;
+  padding: 0 12px;
+  margin-top: 24px;
+}
+
+.formContainer .formRight {
+  width: 66.66%;
+  padding: 0 12px;
+  margin-top: 24px;
+}
+
+.formRight .topTwoinp {
+  display: flex;
+  gap: 20px;
+}
+
+.formRight .topTwoinp input {
+  width: 50%;
+}
+
+.formRight .Secondinp input,
+.formRight textarea {
+  width: 100%;
+  margin-top: 24px;
+}
+
+.formRight textarea {
+  font-size: 14px;
+  padding: 10px 15px;
+  box-shadow: none;
+  border-radius: 0;
+  color: #444444;
+  background-color: color-mix(in srgb, #ffffff, transparent 50%);
+  border-color: color-mix(in srgb, #444444, transparent 80%);
+}
+
+
+.formRight input {
+  font-size: 14px;
+  padding: 10px 15px;
+  box-shadow: none;
+  border-radius: 0;
+  color: #444444;
+  background-color: color-mix(in srgb, #ffffff, transparent 50%);
+  border-color: color-mix(in srgb, #444444, transparent 90%);
+}
+
+.iconAdd {
+  display: flex;
+  margin-bottom: 40px;
+}
+
+.iconAdd .icon {
+  color: #ffffff;
+  background: #e43c5c;
+  font-size: 20px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+  transition: all 0.3s ease-in-out;
+  margin-right: 15px;
+}
+
+.iconAdd .Add h3 {
+  padding: 0;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.iconAdd .Add p {
+  padding: 0;
+  margin-bottom: 0;
+  font-size: 14px;
+}
+
+.btnform {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.btnform button {
+  padding: 10px 30px;
+  color: #ffffff;
+  background: #e43c5c;
+  border: 0;
+  transition: 0.4s;
+  border-radius: 50px;
+}
+
+.btnform button:hover {
+  background: #ee5974;
+
+}
+
+@media (max-width: 992px) {
+  .formContainer {
+   flex-direction: column;
+  }
+
+  
+ .formContainer .formLeft {
+    width: 100%;
+  }
+
+  .formContainer .formRight {
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .formRight .topTwoinp {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .formRight .topTwoinp input {
+    width: 100%;
+  }
+}

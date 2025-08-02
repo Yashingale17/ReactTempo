@@ -1,0 +1,134 @@
+.footerMain {
+  padding-bottom: 50px;
+  color: #ffffff;
+  background-color: #060606;
+  font-size: 14px;
+}
+
+.footerMain .ContainerTop {
+  padding-top: 50px;
+  border-top: 1px solid color-mix(in srgb, #ffffff, transparent 90%);
+}
+
+.topcontent {
+  display: flex; 
+  flex-wrap: wrap; 
+}
+
+.topcontentpartOne {
+  width: 100%; 
+  margin-top: 24px;
+  padding: 0 12px;
+}
+
+.topcontent .topcontentpartTwo {
+  width: 100%;
+  margin-top: 24px;
+  margin-bottom: 30px;
+  padding: 0 12px;
+}
+
+@media (min-width: 768px) {
+  .topcontentpartOne {
+    width: 41.66%;
+  }
+  .topcontent .topcontentpartTwo {
+    width: 16.66%; 
+  }
+}
+
+.topcontentpartTwo h4 {
+  font-size: 16px;
+  font-weight: bold;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.topcontentpartTwo ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: color-mix(in srgb, #ffffff, transparent 20%);
+  display: inline-block;
+  line-height: 1;
+}
+
+.topcontentpartTwo ul li:first-child {
+  padding-top: 0;
+}
+
+.topcontentpartTwo ul li {
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+}
+
+.topcontentpartTwo ul li:hover {
+  cursor: pointer;
+}
+
+.topcontentpartOne h3 {
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+.topcontentpartOne p {
+  font-size: 14px;
+  font-family: "Nunito", sans-serif;
+  margin-bottom: 1rem;
+}
+
+.footlinks {
+  display: flex;
+  margin-top: 1.5rem !important;
+  flex-wrap: wrap; /* Keeps it responsive */
+}
+
+.footlinks a:hover {
+  border: 1px solid #e43c5c;
+}
+
+.footlinks a:hover .linkIcon {
+  color: #e43c5c;
+}
+
+.linkIcon {
+  transition: all 0.4s ease;
+}
+
+.footlinks a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, #ffffff, transparent 50%);
+  font-size: 16px;
+  color: color-mix(in srgb, #ffffff, transparent 50%);
+  margin-right: 10px;
+  transition: all 0.4s ease;
+}
+
+.Containerbottom {
+  padding-top: 25px;
+  padding-bottom: 25px;
+  background-color: color-mix(in srgb, #ffffff, transparent 95%);
+  text-align: center;
+}
+
+.Containerbottom .copyRight {
+  margin: 0;
+}
+
+.Containerbottom .cradit {
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.Containerbottom .cradit span {
+  color: #e43c5c;
+}

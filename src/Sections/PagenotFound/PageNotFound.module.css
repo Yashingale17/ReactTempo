@@ -1,0 +1,56 @@
+
+.notFoundContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.notFoundContent {
+  text-align: center;
+  padding: 30px 40px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.notFoundIcon {
+  color: #e43c5c;
+}
+
+.notFoundTitle {
+  font-size: 72px;
+  font-weight: bold;
+  color: #343a40;
+  margin-top: 20px;
+}
+
+.notFoundSubtitle {
+  font-size: 24px;
+  color: #6c757d;
+  margin-top: 10px;
+}
+
+.notFoundDescription {
+  font-size: 18px;
+  color: #6c757d;
+  margin-top: 20px;
+}
+
+.notFoundButton {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 24px;
+  background-color: #e43c5c;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.notFoundButton:hover {
+  background-color: #c13547;
+}

@@ -1,0 +1,70 @@
+.navbar a {
+  color: white !important;
+  font-family: "Poppins", serif;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 13px 14px;
+  position: relative;
+  overflow: hidden;
+  margin: 0 5px;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  cursor: pointer;
+  color: #e43c5c;
+}
+
+.navbar a::before {
+  content: '';
+  border-bottom: 2px solid #e43c5c;
+  position: absolute;
+  bottom: 0;
+  left: 12px;
+  width: 0%; 
+  transition: width 0.3s ease;
+}
+
+.navbar a:hover::before {
+  width: 70%;
+}
+
+.navbar a.active::before {
+  width: 70%; 
+}
+
+.navbar a.active {
+  font-weight: bold;
+  color: #e43c5c !important; 
+  transition: color 0.3s ease; 
+}
+
+.navbar a.active:not(:hover) {
+  color: black !important; 
+}
+
+.logo {
+  color: white;
+  font-size: 30px;
+  margin: 0;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-family: "Nunito", sans-serif;
+  transition: color 0.3s ease; 
+}
+
+.logo:hover {
+  color: #e43c5c; 
+}
+
+
+.bgTransparentBlack {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); 
+}
+
+.bgTransparent {
+  background-color: transparent !important;
+}

@@ -1,0 +1,72 @@
+.Boxes {
+  width: 100%;
+  box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.Boxes:hover .socialIcons {
+  opacity: 1;
+}
+
+.Boxes .image {
+  width: 100%;
+  position: relative;
+}
+
+.image img {
+  width: 100%;
+  overflow: hidden;
+  height: auto;
+}
+
+.info {
+  text-align: center;
+  padding: 25px 15px;
+}
+
+.info h4 {
+  font-weight: 700;
+  margin-bottom: 5px;
+  font-size: 18px;
+  color: color-mix(in srgb, #444444, transparent 20%);
+}
+
+.info span {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  color: color-mix(in srgb, #444444, transparent 40%);
+}
+
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 0;
+  position: absolute;
+  bottom: 0px;
+  width: 100%;
+  opacity: 0;
+  background-color: color-mix(in srgb, #ffffff, transparent 10%);
+  transition: all 0.6s ease;
+}
+
+.icon {
+  font-size: 20px;
+  color: #444; 
+  padding: 6px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+
+.icon:hover {
+  color: #e43c5c; 
+  transform: scale(1.1); 
+}

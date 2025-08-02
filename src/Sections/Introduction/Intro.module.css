@@ -1,0 +1,63 @@
+.intro {
+  height: 100vh;
+  background-image: url('hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat  ;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.648);
+  z-index: 1;
+}
+
+.intro h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.intro p {
+  font-size: 24px;
+}
+
+.intro h1,
+.intro p {
+  position: relative; /* Ensure text is above the overlay */
+  z-index: 2;
+}
+
+.startedbtn {
+  border-radius: 22px;
+  background-color: transparent;
+  color: white; /* Text color white for the button */
+  position: relative;
+  z-index: 2;
+  border: 1px solid white;
+  transition: all 0.3s, color 0.5s;
+}
+
+.startedbtn:hover {
+  background-color: #e43c5c;
+  border: 1px solid #e43c5c;
+  color: white; 
+}
+
+.startedbtn .textdecorationnone {
+  text-decoration: none;
+  color: white; 
+}
+
+.startedbtn .textdecorationnone:hover {
+  color: white; 
+}
